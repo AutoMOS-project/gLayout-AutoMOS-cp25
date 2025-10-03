@@ -364,7 +364,7 @@ def multiplier(
         emitter_rmult = 1
     # call finger array
     multiplier = draw_bjt(pdk, active_area,
-                          bjt_type, draw_dnwell=False)
+                          bjt_type, draw_dnwell=False, with_labels=False)
     # route base and collector
     # tested with 5x5 size, need to test with smaller sizes
     if routing:
